@@ -81,7 +81,7 @@
 .publication-links a { padding: .42rem .58rem; border: 1px solid rgba(19, 37, 31, .25); font-family: $monospace; font-size: .54rem; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: .06em; transition: color .2s ease, background .2s ease; }
 .publication-links a:hover { color: #fff; background: var(--home-teal); border-color: var(--home-teal); }
 
-.home-contact { padding: clamp(6rem, 11vw, 10rem) 0; }
+.home-contact { padding: clamp(5rem, 8vw, 7rem) 0 clamp(2.5rem, 4vw, 4rem); }
 .home-contact h2 { margin: 0; font-size: clamp(3rem, 7vw, 7rem); }
 .home-contact h2 em { color: var(--home-teal); font-weight: 400; }
 
