@@ -12,13 +12,19 @@ redirect_from:
   <div class="home-hero__copy">
     <p class="home-eyebrow"><span></span> Robotics</p>
     <p class="home-hero__lead">Hi, I’m Zhuxiu</p>
-    <!-- Add your personal introduction here. -->
+    <div class="home-hero__bio">
+      <p>I am a senior undergraduate in Mechanical Engineering at Shanghai Jiao Tong University. I am currently working with <a href="https://me.berkeley.edu/people/masayoshi-tomizuka/">Prof. Masayoshi Tomizuka</a> and <a href="https://dingmyu.github.io/">Prof. Mingyu Ding</a> at UC Berkeley, and with <a href="https://datascience.hku.hk/people/yi-ma/">Prof. Yi Ma</a> at The University of Hong Kong.</p>
+      <p>Previously, I worked with <a href="https://zju-fast-lab.github.io/author/fei-gao-%E9%AB%98%E9%A3%9E/">Prof. Fei Gao</a> at Zhejiang University, and with <a href="https://soo.sjtu.edu.cn/teacher-list/zengzheng.html">Prof. Zheng Zeng</a> at Shanghai Jiao Tong University.</p>
+    </div>
     <div class="home-actions">
       <a class="home-button home-button--primary" href="#publications">View publications <span aria-hidden="true">↘</span></a>
       <a class="home-button" href="mailto:xuzhuxiuxzx@sjtu.edu.cn">Get in touch</a>
     </div>
   </div>
 
+  <figure class="home-hero__portrait">
+    <img src="{{ '/images/zhuxiu.jpg' | relative_url }}" alt="Zhuxiu Xu speaking at ICRA 2024">
+  </figure>
 </section>
 
 <section class="home-section" id="publications">

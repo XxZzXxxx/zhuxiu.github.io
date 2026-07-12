@@ -20,12 +20,13 @@
 .home-hero {
   min-height: calc(100vh - 70px);
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr);
+  gap: clamp(3rem, 7vw, 7rem);
   align-items: center;
   padding: clamp(4rem, 9vw, 8rem) 0;
 }
 
-.home-hero__copy { max-width: 940px; }
+.home-hero__copy { max-width: 760px; }
 
 .home-eyebrow,
 .home-kicker {
@@ -41,7 +42,12 @@
 .home-eyebrow span { width: 2rem; height: 1px; background: currentColor; }
 
 .home-hero__lead { max-width: 700px; margin: 2.2rem 0 1.25rem; font-size: clamp(1.45rem, 2.4vw, 2.15rem); line-height: 1.14; letter-spacing: -.035em; }
-.home-hero__intro { max-width: 620px; color: var(--home-muted); font-size: .98rem; line-height: 1.7; }
+.home-hero__bio { max-width: 700px; color: var(--home-muted); font-size: clamp(.76rem, 1vw, .88rem); line-height: 1.7; }
+.home-hero__bio p { margin: 0 0 .9rem; }
+.home-hero__bio a { color: var(--home-ink); text-decoration-color: rgba(19, 37, 31, .35); text-underline-offset: .16em; }
+.home-hero__bio a:hover { color: var(--home-teal); }
+.home-hero__portrait { align-self: center; width: 100%; margin: 0; overflow: hidden; background: #d9d6ce; }
+.home-hero__portrait img { display: block; width: 100%; aspect-ratio: 3 / 4; margin: 0; object-fit: cover; object-position: 51% 34%; }
 .home-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 2rem; }
 
 .home-button {
@@ -87,6 +93,7 @@
 
 @media (max-width: 900px) {
   .home-hero { grid-template-columns: 1fr; min-height: auto; }
+  .home-hero__portrait { max-width: 560px; }
   .home-section__heading { grid-template-columns: 1fr; }
   .home-section__heading > a { justify-self: start; }
 }
