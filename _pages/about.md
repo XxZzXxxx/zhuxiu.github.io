@@ -39,7 +39,7 @@ redirect_from:
       <div class="publication-item__content">
         <h3>DexVerse: A Modular Benchmark for Multi-Task, Multi-Embodiment Dexterous Manipulation</h3>
         <p class="publication-authors">Yunchao Yao*, <strong>Zhuxiu Xu*</strong>, Tianqi Zhang, Zixian Liu, Sikai Li, Zhenyu Wei, Feng Chen, Dihong Huang, Kechang Wan, Chenyang Ma, Shuqi Zhao, Shenghua Gao, Masayoshi Tomizuka, Yi Ma, Mingyu Ding</p>
-        <p class="publication-venue">Submitted to CoRL 2026 · Preprint</p>
+        <p class="publication-venue">arXiv preprint</p>
       </div>
       <div class="publication-links">
         <a href="https://arxiv.org/abs/2607.08751">Paper ↗</a>
@@ -53,7 +53,7 @@ redirect_from:
       <div class="publication-item__content">
         <h3>DexCompose: Reusing Dexterous Policies for Multi-Task Manipulation with a Single Hand</h3>
         <p class="publication-authors">Dihong Huang, Zhenyu Wei, <strong>Zhuxiu Xu</strong>, Yunchao Yao, Sikai Li, Mingyu Ding</p>
-        <p class="publication-venue">Submitted to CoRL 2026 · Preprint</p>
+        <p class="publication-venue">arXiv preprint</p>
       </div>
       <div class="publication-links">
         <a href="https://arxiv.org/abs/2606.28323">Paper ↗</a>
@@ -67,7 +67,7 @@ redirect_from:
       <div class="publication-item__content">
         <h3>DexHoldem: Playing Texas Hold’em with Dexterous Embodied System</h3>
         <p class="publication-authors">Feng Chen*, Tianzhe Chu*, Li Sun*, Pei Zhou*, <strong>Zhuxiu Xu</strong>, Shenghua Gao, Yuexiang Zhai, Yanchao Yang, Yi Ma</p>
-        <p class="publication-venue">Preprint</p>
+        <p class="publication-venue">arXiv preprint</p>
       </div>
       <div class="publication-links">
         <a href="https://arxiv.org/abs/2605.18727">Paper ↗</a>
